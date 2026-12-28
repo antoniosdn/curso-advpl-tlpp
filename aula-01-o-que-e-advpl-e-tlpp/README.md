@@ -4,8 +4,8 @@ O mesmo cálculo escrito nas duas linguagens: quantidade vezes preço.
 
 | Fonte | Linguagem | Função | O que observar |
 |---|---|---|---|
-| [aula01_soma.prw](aula01_soma.prw) | ADVPL | `SomaItem` | nome curto, por causa do limite de 10 caracteres |
-| [aula01_calcula.tlpp](aula01_calcula.tlpp) | TLPP | `CalculaTotalDoItem` | nome longo e tipos declarados com `as Numeric` |
+| [SomaItem.prw](SomaItem.prw) | ADVPL | `SomaItem` | nome curto, por causa do limite de 10 caracteres |
+| [CalculaTotalDoItem.tlpp](CalculaTotalDoItem.tlpp) | TLPP | `CalculaTotalDoItem` | nome longo e tipos declarados com `as Numeric` |
 
 No ADVPL, o prefixo `U_` da `User Function` conta no limite. Sobram 8 caracteres para o nome, exatamente o tamanho de `SomaItem`.
 
