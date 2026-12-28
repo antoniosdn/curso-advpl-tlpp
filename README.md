@@ -25,7 +25,7 @@ As aulas com link já têm pasta. As demais são o plano do curso e podem mudar.
 ### Módulo 1: Fundamentos
 
 1. [O que é ADVPL e TLPP](aula-01-o-que-e-advpl-e-tlpp/)
-2. Como o Protheus funciona
+2. [Como o Protheus funciona](aula-02-como-o-protheus-funciona/)
 3. Do fonte ao RPO
 4. Dicionário, empresas e filiais
 
