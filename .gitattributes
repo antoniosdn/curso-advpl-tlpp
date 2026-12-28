@@ -1,0 +1,5 @@
+# Fontes gravados byte a byte: sem conversao de fim de linha
+*.prw -text
+*.tlpp -text
+*.ch -text
+*.th -text

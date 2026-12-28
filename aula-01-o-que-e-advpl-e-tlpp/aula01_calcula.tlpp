@@ -1,0 +1,9 @@
+// Aula 1, cena 8: trecho exibido no video
+User Function CalculaTotalDoItem(nQuantidade as Numeric, nPreco as Numeric) as Numeric
+    Local nTotal := nQuantidade * nPreco as Numeric
+Return nTotal
+
+// Teste: registra o resultado no console do AppServer
+User Function ZTAula01Tlpp()
+    ConOut("AULA01 TLPP CalculaTotalDoItem(3, 12.50) = " + cValToChar(U_CalculaTotalDoItem(3, 12.50)))
+Return
