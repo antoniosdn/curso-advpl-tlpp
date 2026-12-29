@@ -26,7 +26,7 @@ As aulas com link já têm pasta. As demais são o plano do curso e podem mudar.
 
 1. [O que é ADVPL e TLPP](aula-01-o-que-e-advpl-e-tlpp/)
 2. [Como o Protheus funciona](aula-02-como-o-protheus-funciona/)
-3. Do fonte ao RPO
+3. [Do fonte ao RPO](aula-03-do-fonte-ao-rpo/)
 4. Dicionário, empresas e filiais
 
 ### Módulo 2: A linguagem

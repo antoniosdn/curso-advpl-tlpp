@@ -1,0 +1,12 @@
+// Aula 3, cenas 1, 3, 9 e 10: trecho exibido no video
+User Function PedidoPrecisaAprovar(nValor as Numeric) as Logical
+    If nValor > 1000
+        Return .T.
+    EndIf
+Return .F.
+
+// Teste: registra os resultados no console do AppServer
+User Function ZTAula03()
+    ConOut("AULA03 valor 1000 = " + cValToChar(U_PedidoPrecisaAprovar(1000)))
+    ConOut("AULA03 valor 5000 = " + cValToChar(U_PedidoPrecisaAprovar(5000)))
+Return
