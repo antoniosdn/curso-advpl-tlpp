@@ -1,0 +1,14 @@
+// Aula 5, exercicio: dados de um item do pedido (resposta de exemplo)
+User Function ItemDoPedido()
+    Local cNumeroPedido  := "000010" as Character
+    Local cItem          := "0001" as Character
+    Local cProduto       := "CANETA-AZUL" as Character
+    Local nQuantidade    := 10 as Numeric
+    Local nPrecoUnitario := 2.50 as Numeric
+
+    ConOut("Pedido: " + cNumeroPedido)
+    ConOut("Item: " + cItem)
+    ConOut("Produto: " + cProduto)
+    ConOut("Quantidade: " + cValToChar(nQuantidade))
+    ConOut("Preco unitario: " + cValToChar(nPrecoUnitario))
+Return

@@ -32,7 +32,7 @@ As aulas com link já têm pasta. As demais são o plano do curso e podem mudar.
 ### Módulo 2: A linguagem
 
 5. [Variáveis e tipos](aula-05-variaveis-e-tipos/)
-6. Escopo
+6. [Escopo](aula-06-escopo/)
 7. Operadores e decisões
 8. Repetição
 9. Funções

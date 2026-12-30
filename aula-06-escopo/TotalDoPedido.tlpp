@@ -1,0 +1,12 @@
+// Aula 6: o mesmo codigo corrigido, em TLPP
+User Function TotalDoPedido()
+    Local nValorTotal := 850 as Numeric
+
+    U_FreteDoPedido()
+    ConOut("Total do pedido: " + cValToChar(nValorTotal))
+Return
+
+User Function FreteDoPedido()
+    Local nValorFrete := 35 as Numeric
+    ConOut("Frete: " + cValToChar(nValorFrete))
+Return

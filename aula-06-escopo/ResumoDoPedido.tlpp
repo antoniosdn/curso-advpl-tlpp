@@ -1,0 +1,12 @@
+// Aula 6, exercicio: ache o erro de escopo
+User Function ResumoDoPedido()
+    Private nQuantidade := 10 as Numeric
+
+    U_ContaLinhas()
+    ConOut("Quantidade de canetas: " + cValToChar(nQuantidade))
+Return
+
+User Function ContaLinhas()
+    nQuantidade := 3
+    ConOut("Linhas do pedido: " + cValToChar(nQuantidade))
+Return
