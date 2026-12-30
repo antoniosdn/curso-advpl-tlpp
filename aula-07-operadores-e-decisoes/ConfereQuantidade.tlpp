@@ -1,0 +1,13 @@
+// Aula 7: o mesmo If, em TLPP
+User Function ConfereQuantidade()
+    Local nQuantidade := 10 as Numeric
+    Local cAviso      := "" as Character
+
+    If nQuantidade > 0
+        cAviso := "Quantidade certa"
+    Else
+        cAviso := "Informe a quantidade"
+    EndIf
+
+    ConOut(cAviso)
+Return

@@ -1,0 +1,12 @@
+// Aula 6, exercicio: declaracoes corrigidas (resposta de exemplo)
+User Function ResumoCorrigido()
+    Local nQuantidade := 10 as Numeric
+
+    U_ContaLinhasCorrigido()
+    ConOut("Quantidade de canetas: " + cValToChar(nQuantidade))
+Return
+
+User Function ContaLinhasCorrigido()
+    Local nLinhas := 3 as Numeric
+    ConOut("Linhas do pedido: " + cValToChar(nLinhas))
+Return
