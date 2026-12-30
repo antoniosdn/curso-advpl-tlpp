@@ -1,0 +1,14 @@
+// Aula 5: dados do cabecalho do pedido, em TLPP
+User Function CabecalhoDoPedido()
+    Local cSolicitante := "Ana" as Character
+    Local nValorTotal  := 850.50 as Numeric
+    Local dDataEntrega := SToD("20270115") as Date
+    Local lAprovado    := .T. as Logical
+
+    nValorTotal := nValorTotal + 100
+
+    ConOut("Solicitante: " + cSolicitante)
+    ConOut("Total: " + cValToChar(nValorTotal))
+    ConOut("Entrega: " + DToC(dDataEntrega))
+    ConOut("Aprovado: " + cValToChar(lAprovado))
+Return
