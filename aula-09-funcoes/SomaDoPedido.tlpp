@@ -1,0 +1,32 @@
+// Aula 8, exercicio: somar os itens e conferir a regra (resposta de exemplo)
+User Function SomaDoPedido()
+    Local nItem           := 0 as Numeric
+    Local nValorItem      := 0 as Numeric
+    Local nValorTotal     := 0 as Numeric
+    Local lPrecisaAprovar := .F. as Logical
+
+    For nItem := 1 To 4
+        Do Case
+            Case nItem == 1
+                nValorItem := 10 * 2.50
+            Case nItem == 2
+                nValorItem := 5 * 20
+            Case nItem == 3
+                nValorItem := 2 * 300
+            Case nItem == 4
+                nValorItem := 3 * 120
+        EndCase
+
+        nValorTotal := nValorTotal + nValorItem
+        ConOut("Item " + cValToChar(nItem) + ": valor " + cValToChar(nValorItem) + ", total " + cValToChar(nValorTotal))
+    Next nItem
+
+    If nValorTotal > 1000
+        lPrecisaAprovar := .T.
+    Else
+        lPrecisaAprovar := .F.
+    EndIf
+
+    ConOut("Total do pedido: " + cValToChar(nValorTotal))
+    ConOut("Precisa de aprovacao: " + cValToChar(lPrecisaAprovar))
+Return

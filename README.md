@@ -35,7 +35,7 @@ As aulas com link já têm pasta. As demais são o plano do curso e podem mudar.
 6. [Escopo](aula-06-escopo/)
 7. [Operadores e decisões](aula-07-operadores-e-decisoes/)
 8. [Repetição](aula-08-repeticao/)
-9. Funções
+9. [Funções](aula-09-funcoes/)
 10. Arrays
 11. Blocos de código
 12. JSON

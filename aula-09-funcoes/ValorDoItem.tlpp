@@ -1,0 +1,16 @@
+// Aula 9: as mesmas funcoes, em TLPP, com o tipo da entrada e da saida
+User Function ValorDoItem(nQuantidade as Numeric, nPreco as Numeric) as Numeric
+    Local nValorItem := 0 as Numeric
+
+    If QuantidadeValida(nQuantidade)
+        nValorItem := nQuantidade * nPreco
+    EndIf
+Return nValorItem
+
+Static Function QuantidadeValida(nQuantidade as Numeric) as Logical
+Return nQuantidade > 0
+
+User Function UsaValorDoItem()
+    ConOut("Dez canetas: " + cValToChar(U_ValorDoItem(10, 2.50)))
+    ConOut("Quantidade zero: " + cValToChar(U_ValorDoItem(0, 2.50)))
+Return
