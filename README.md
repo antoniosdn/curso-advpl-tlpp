@@ -34,7 +34,7 @@ As aulas com link já têm pasta. As demais são o plano do curso e podem mudar.
 5. [Variáveis e tipos](aula-05-variaveis-e-tipos/)
 6. [Escopo](aula-06-escopo/)
 7. [Operadores e decisões](aula-07-operadores-e-decisoes/)
-8. Repetição
+8. [Repetição](aula-08-repeticao/)
 9. Funções
 10. Arrays
 11. Blocos de código

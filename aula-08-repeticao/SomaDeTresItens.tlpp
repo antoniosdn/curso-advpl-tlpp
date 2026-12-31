@@ -1,0 +1,12 @@
+// Aula 8: o mesmo For, em TLPP
+User Function SomaDeTresItens()
+    Local nItem       := 0 as Numeric
+    Local nValorTotal := 0 as Numeric
+
+    For nItem := 1 To 3
+        nValorTotal := nValorTotal + 25
+        ConOut("Item " + cValToChar(nItem) + ": total " + cValToChar(nValorTotal))
+    Next nItem
+
+    ConOut("Total: " + cValToChar(nValorTotal))
+Return

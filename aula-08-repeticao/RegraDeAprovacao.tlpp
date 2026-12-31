@@ -1,0 +1,13 @@
+// Aula 7, exercicio: o pedido precisa de aprovacao? (resposta de exemplo)
+User Function RegraDeAprovacao()
+    Local nValorTotal     := 1200 as Numeric
+    Local lPrecisaAprovar := .F. as Logical
+
+    If nValorTotal > 1000
+        lPrecisaAprovar := .T.
+    Else
+        lPrecisaAprovar := .F.
+    EndIf
+
+    ConOut("Precisa de aprovacao: " + cValToChar(lPrecisaAprovar))
+Return
