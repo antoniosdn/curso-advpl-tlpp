@@ -7,3 +7,5 @@
 *.ini
 *.ppo
 *.errprw
+.tds/
+**/.github/instructions/tds-vscode-*
